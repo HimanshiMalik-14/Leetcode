@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1664-ways-to-make-a-fair-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2079-watering-plants](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2079-watering-plants) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1664-ways-to-make-a-fair-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1664-ways-to-make-a-fair-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Greedy
 |  |
