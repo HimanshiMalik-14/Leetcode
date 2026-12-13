@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1664-ways-to-make-a-fair-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1664-ways-to-make-a-fair-array) |
+| [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2079-watering-plants](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2079-watering-plants) |
@@ -193,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1669-merge-in-between-linked-lists](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1669-merge-in-between-linked-lists) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
