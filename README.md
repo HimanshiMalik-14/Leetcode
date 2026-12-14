@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Prefix Sum
@@ -255,4 +256,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
