@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Prefix Sum
@@ -250,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0292-nim-game) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
