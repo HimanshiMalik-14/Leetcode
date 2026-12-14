@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0344-reverse-string) |
+| [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0164-maximum-gap) |
+| [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [0905-sort-array-by-parity](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
