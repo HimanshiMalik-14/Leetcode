@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0179-largest-number) |
+| [0205-isomorphic-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0344-reverse-string) |
 | [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0141-linked-list-cycle](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0205-isomorphic-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
