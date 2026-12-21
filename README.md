@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0031-next-permutation) |
+| [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0164-maximum-gap) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Counting Sort
 |  |
