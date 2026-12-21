@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0045-jump-game-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0031-next-permutation) |
+| [0045-jump-game-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0045-jump-game-ii) |
 | [0179-largest-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0179-largest-number) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
 ## Quicksort
