@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 | [0045-jump-game-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0075-sort-colors) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0205-isomorphic-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 ## Linked List
 |  |
 | ------- |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Counting Sort
@@ -296,4 +300,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
