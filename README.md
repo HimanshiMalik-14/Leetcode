@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0260-single-number-iii) |
 | [0303-range-sum-query-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0905-sort-array-by-parity](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1664-ways-to-make-a-fair-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1664-ways-to-make-a-fair-array) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0048-rotate-image) |
+| [0304-range-sum-query-2d-immutable](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Counting Sort
 |  |
