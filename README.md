@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2843-count-symmetric-integers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Prefix Sum
 |  |
@@ -315,4 +316,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0037-sudoku-solver) |
+## Enumeration
+|  |
+| ------- |
+| [2843-count-symmetric-integers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2843-count-symmetric-integers) |
 <!---LeetCode Topics End-->
