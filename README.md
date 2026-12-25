@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1859-sorting-the-sentence](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1859-sorting-the-sentence) |
 ## Tree
 |  |
 | ------- |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1859-sorting-the-sentence) |
 ## Design
 |  |
 | ------- |
