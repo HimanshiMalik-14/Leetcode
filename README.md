@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0415-add-strings) |
 | [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
 | [1108-defanging-an-ip-address](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1108-defanging-an-ip-address) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0415-add-strings) |
 | [2079-watering-plants](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
+| [0415-add-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0415-add-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2843-count-symmetric-integers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
