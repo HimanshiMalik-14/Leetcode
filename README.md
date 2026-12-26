@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2785-sort-vowels-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1859-sorting-the-sentence) |
+| [2785-sort-vowels-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2785-sort-vowels-in-a-string) |
 ## Tree
 |  |
 | ------- |
