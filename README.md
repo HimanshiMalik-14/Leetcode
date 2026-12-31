@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1664-ways-to-make-a-fair-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1664-ways-to-make-a-fair-array) |
 | [1672-richest-customer-wealth](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1833-maximum-ice-cream-bars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2079-watering-plants](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2079-watering-plants) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [1859-sorting-the-sentence](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1859-sorting-the-sentence) |
 | [2785-sort-vowels-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2785-sort-vowels-in-a-string) |
 ## Tree
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0409-longest-palindrome) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
+| [1833-maximum-ice-cream-bars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 ## Quicksort
 |  |
 | ------- |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 ## Bucket Sort
 |  |
 | ------- |
