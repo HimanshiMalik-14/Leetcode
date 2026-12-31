@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0415-add-strings) |
+| [0686-repeated-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0686-repeated-string-match) |
 | [0791-custom-sort-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0791-custom-sort-string) |
 | [0942-di-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0942-di-string-match) |
 | [1108-defanging-an-ip-address](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1108-defanging-an-ip-address) |
@@ -382,16 +383,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0686-repeated-string-match) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
