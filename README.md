@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/HimanshiMalik-14/Leetcode/tree/master/0415-add-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1837-sum-of-digits-in-base-k](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1837-sum-of-digits-in-base-k) |
 | [2843-count-symmetric-integers](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Prefix Sum
