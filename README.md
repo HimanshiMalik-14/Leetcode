@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2785-sort-vowels-in-a-string](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2460-apply-operations-to-an-array) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2848-points-that-intersect-with-cars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2848-points-that-intersect-with-cars) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/HimanshiMalik-14/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1122-relative-sort-array](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1122-relative-sort-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/HimanshiMalik-14/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/HimanshiMalik-14/Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Bucket Sort
 |  |
 | ------- |
